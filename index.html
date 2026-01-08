@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivi Add Agency</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="hero">
+    <div class="glass-box">
+
+      <div class="profile-picture">
+        <img src="image.png" alt="Logo">
+      </div>
+
+      <h1 class="heading">🔥 Shivi Ads Agency 🔥</h1>
+      <p class="tagline">India’s Trusted Cricket Promotion Hub</p>
+
+
+
+      <!-- WhatsApp Button -->
+      <a href="https://wa.me/+919532473116?text=Hi%20I%20want%20to%20join%20Shivi%20Adds%20Agency" 
+         class="btn whatsapp-btn">
+        Join Now on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <p class="btn-text">✔ Free Tips • ✔ 99% Accuracy • ✔ Daily Updates</p>
+
+      <div class="services">
+        <div class="service">🏆 CRICKET MATCH ADS SETUP</div>
+        <div class="service">🏆 STOCK ADS SETUP</div>
+        <div class="service">🏆 COLOUR PREDICTION SETUP</div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const target = 74028;
+    const duration = 8000;
+    const el = document.getElementById("subscriber-count");
+    let start = null;
+
+    function counter(time) {
+      if (!start) start = time;
+      const progress = time - start;
+      const count = Math.min(Math.floor((progress / duration) * target), target);
+      el.innerText = count.toLocaleString();
+      if (count < target) requestAnimationFrame(counter);
+    }
+    requestAnimationFrame(counter);
+  </script>
+
+</body>
+</html>
